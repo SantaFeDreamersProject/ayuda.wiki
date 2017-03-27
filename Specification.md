@@ -1,6 +1,6 @@
 # Workflow
 
-An Agency Member has determined there is a real situation underway and have identified a person or group of people that need legal assistance. The Agency Member navigates to the Callout UI and enters in the required information and submits the form. When form is submitted:
+An Agency Member has determined there is a real situation underway and has identified a person or group of people that need legal assistance. The Agency Member navigates to the Callout UI and enters in the required information and submits the form. When form is submitted:
 
 - Client receives notification/reminder of rights (do not speak to ICE at all)
 - Client receives notification that request for legal assistance has been made
