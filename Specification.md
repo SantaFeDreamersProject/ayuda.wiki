@@ -6,7 +6,7 @@ An Agency Member has determined there is a real situation underway and has ident
 - Client receives notification that request for legal assistance has been made
 - Everyone on responder list is sent a notification that there is a situation where a client needs help, and the location of the client, along with a link to the responder form:
 
-The Responder receives the text, navigates the responder form and completes the form, saying they can respond. Upon submission:
+The Responder receives the text, navigates the responder form and completes the form, saying they can respond. Upon submission (in the affirmative):
 
 - Everyone on the responder list is notified that someone has responded and they are no longer needed for this situation. 
 - All of the clients details (they don't get this until they affirm they can respond) are shown to the responder
